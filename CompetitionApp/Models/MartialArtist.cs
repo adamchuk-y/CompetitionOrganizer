@@ -10,6 +10,7 @@ public class MartialArtist : Athlete
     public MartialArtist (string name, string surname, string sex, int age, float weight, int wins, int rank) 
     : base (name, surname, sex, age)
     {
+        Picture = AthleteImagesFactory.CreateMartialArtistImage();
         Weight = weight;
         Wins = wins;
         Rank = rank;

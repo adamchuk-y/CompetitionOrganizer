@@ -4,6 +4,7 @@ using Microsoft.VisualBasic;
 using MyFirstApp.Interfaces;
 using MyFirstApp.Models;
 using MyFirstApp.Services;
+using MyFirstApp.Builders;
 namespace MyFirstApp.UI;
 
 public class ConsoleMenu {
@@ -53,7 +54,17 @@ public class ConsoleMenu {
                 float weight = InputValidator.GetValidFloat("Введіть вагу: ");
                 int rank = InputValidator.GetValidInt("Введіть кю: ");
                 int wins = InputValidator.GetValidInt("Введіть кількість перемог: ");
-                athlete = new MartialArtist(name, surname, sex, age, weight, wins, rank);
+                //ununderstandable places to write features
+                var builder = new MartialArtistBuilder();
+                builder.SetName(name);
+                builder.SetSurname(surname);
+                builder.SetSex(sex);
+                builder.SetAge(age);
+                builder.SetWeight(weight);
+                builder.SetRank(rank);
+                builder.SetWins(wins);
+                athlete = builder.Build();
+
                 if (_manager.AddToBase(athlete))
                 {
                 Console.WriteLine("Каратиста успішно додано!");
@@ -63,7 +74,15 @@ public class ConsoleMenu {
             else if (sportChoice == 2)
             {
                 float time = InputValidator.GetValidFloat("Введіть найкращий час (секунди): ");
-                athlete = new Runner(name, surname, sex, age, time);
+
+                var builder = new RunnerBuilder();
+                builder.SetName(name);
+                builder.SetSurname(surname);
+                builder.SetSex(sex);
+                builder.SetAge(age);
+                builder.SetBestTime(time);
+                athlete = builder.Build();
+                
                 if (_manager.AddToBase(athlete))
                 {
                 Console.WriteLine("Бігуна успішно додано!");
