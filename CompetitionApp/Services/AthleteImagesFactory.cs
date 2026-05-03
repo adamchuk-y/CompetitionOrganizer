@@ -1,3 +1,4 @@
+using MyFirstApp.Models;
 namespace MyFirstApp.Services;
 
 class AthleteImagesFactory

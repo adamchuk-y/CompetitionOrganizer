@@ -1,5 +1,5 @@
 using System.Net.Mail;
-
+using MyFirstApp.Services;
 namespace MyFirstApp.Models;
 
 public class MartialArtist : Athlete

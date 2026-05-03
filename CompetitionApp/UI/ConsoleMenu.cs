@@ -9,7 +9,7 @@ namespace MyFirstApp.UI;
 
 public class ConsoleMenu {
     private readonly IAthleteManager _manager;
-
+    private readonly HistoryManager _historyManager = new HistoryManager();
     public ConsoleMenu(IAthleteManager manager)
     {
         _manager = manager;
@@ -29,6 +29,7 @@ public class ConsoleMenu {
         Console.WriteLine("6 - Створити рейтингову таблицю для чоловіків");
         Console.WriteLine("7 - Провести змагання (жеребкування/забіг)");
         Console.WriteLine("8 - Показати всіх учасників змагань");
+        Console.WriteLine("9 - Скасувати зміни (Undo)");
         Console.WriteLine("0 - Вийти");
 
         int choice = InputValidator.GetValidInt("Ваш вибір: ");
@@ -37,6 +38,7 @@ public class ConsoleMenu {
         {
             case 1:
             Athlete athlete;
+            _historyManager.Backup(_manager.SaveState());
             Console.Write("Введіть прізвище: ");
             string surname = Console.ReadLine() ?? "Unknown";
             Console.Write("Введіть ім'я: ");
@@ -94,6 +96,7 @@ public class ConsoleMenu {
             }
             break;
             case 2:
+                _historyManager.Backup(_manager.SaveState());
                 Console.Write("Введіть прізвище: ");
                 string sur = Console.ReadLine();
                 Console.Write("Введіть ім'я: ");
@@ -109,6 +112,7 @@ public class ConsoleMenu {
                 break;
             
             case 3:
+                _historyManager.Backup(_manager.SaveState());
                 Console.Write("Введіть прізвище: ");
                 string sur2 = Console.ReadLine();
                 Console.Write("Введіть ім'я: ");
@@ -194,6 +198,18 @@ public class ConsoleMenu {
                 List<Athlete> toShowAthletes = _manager.GetAllAthletes(); 
                 ShowAllAthletes(toShowAthletes);
                 break;
+            case 9:
+                if(_historyManager.CanUndo())
+                {
+                var lastState = _historyManager.Undo();
+                _manager.LoadState(lastState);
+                Console.WriteLine("Останню дію скасовано.");
+                }
+                else
+                {
+                    Console.WriteLine("Попереднього стану не існує. База порожня.");
+                }
+            break;
             case 0:
                 Console.WriteLine("Програму завершено.");
                 return; 
