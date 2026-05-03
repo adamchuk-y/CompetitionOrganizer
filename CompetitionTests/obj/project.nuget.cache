@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "q38m48RaL2Y=",
+  "dgSpecHash": "M0C7yKFfGQE=",
   "success": true,
-  "projectFilePath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/CompetitionTests.csproj",
+  "projectFilePath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/CompetitionTests.csproj",
   "expectedPackageFiles": [
     "/Users/yelyzaveta/.nuget/packages/coverlet.collector/6.0.2/coverlet.collector.6.0.2.nupkg.sha512",
     "/Users/yelyzaveta/.nuget/packages/microsoft.codecoverage/17.12.0/microsoft.codecoverage.17.12.0.nupkg.sha512",

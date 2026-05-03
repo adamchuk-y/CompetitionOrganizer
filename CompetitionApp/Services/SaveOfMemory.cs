@@ -38,4 +38,17 @@ public class SaveOfMemory : IAthleteRepository
     {
         return _allAthletes;
     }
+    //for memento
+    public AthletesMemento SaveState()
+    {
+        return new AthletesMemento(_allAthletes);
+    }
+    public void LoadState(AthletesMemento memento)
+    {
+        _allAthletes = memento.GetState();
+    }
+    public void SetAll(List<Athlete> athletes)
+{
+    _allAthletes = new List<Athlete>(athletes);
+}
 }

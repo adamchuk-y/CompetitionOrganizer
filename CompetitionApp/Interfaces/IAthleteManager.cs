@@ -1,4 +1,5 @@
 using MyFirstApp.Models;
+using MyFirstApp.Services;
 
 namespace MyFirstApp.Interfaces;
 
@@ -11,4 +12,6 @@ public interface IAthleteManager
     List<string> GetRatingTable(string sexParametr, int choice); // 5-6 Anonym Class
     List<string> RunTournament(ICompetition competitionSystem);
     List<Athlete> GetAllAthletes();
+    AthletesMemento SaveState();
+    void LoadState(AthletesMemento memento);
 }

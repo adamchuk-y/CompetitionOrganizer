@@ -1,6 +1,7 @@
 using System.Runtime.CompilerServices;
 using MyFirstApp.Interfaces;
 using MyFirstApp.Models;
+using MyFirstApp.Services;
 namespace MyFirstApp.Services;
 
 public class AthleteManager : IAthleteManager
@@ -73,5 +74,14 @@ public class AthleteManager : IAthleteManager
     public List<Athlete> GetAllAthletes() 
     {
         return _repository.GetAll().ToList(); 
+    }
+    public AthletesMemento SaveState()
+    {
+        return new AthletesMemento(_repository.GetAll().ToList());
+    }
+
+    public void LoadState(AthletesMemento memento)
+    {
+        _repository.SetAll(memento.GetState()); 
     }
 }

@@ -114,11 +114,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj",
+      "projectUniqueName": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj",
       "projectName": "CompetitionApp",
-      "projectPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj",
+      "projectPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj",
       "packagesPath": "/Users/yelyzaveta/.nuget/packages/",
-      "outputPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/obj/",
+      "outputPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/yelyzaveta/.nuget/NuGet/NuGet.Config"

@@ -1,3 +1,5 @@
+using System.Reflection;
+using MyFirstApp.Services;
 namespace MyFirstApp.Models;
 
 public class Runner : Athlete
@@ -6,6 +8,7 @@ public class Runner : Athlete
     public Runner (string name, string surname, string sex, int age, float bestTime)
     : base (name, surname, sex, age)
     {
+        Picture = AthleteImagesFactory.CreateRunnerImage();
         BestTimeSeconds = bestTime;
     }
     public override float Rate

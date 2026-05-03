@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/CompetitionTests.csproj": {}
+    "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/CompetitionTests.csproj": {}
   },
   "projects": {
-    "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj": {
+    "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj",
+        "projectUniqueName": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj",
         "projectName": "CompetitionApp",
-        "projectPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj",
+        "projectPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj",
         "packagesPath": "/Users/yelyzaveta/.nuget/packages/",
-        "outputPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/obj/",
+        "outputPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/yelyzaveta/.nuget/NuGet/NuGet.Config"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/CompetitionTests.csproj": {
+    "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/CompetitionTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/CompetitionTests.csproj",
+        "projectUniqueName": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/CompetitionTests.csproj",
         "projectName": "CompetitionTests",
-        "projectPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/CompetitionTests.csproj",
+        "projectPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/CompetitionTests.csproj",
         "packagesPath": "/Users/yelyzaveta/.nuget/packages/",
-        "outputPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionTests/obj/",
+        "outputPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionTests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/yelyzaveta/.nuget/NuGet/NuGet.Config"
@@ -91,8 +91,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj": {
-                "projectPath": "/Users/yelyzaveta/Desktop/CompetitionOrganizer/CompetitionApp/CompetitionApp.csproj"
+              "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj": {
+                "projectPath": "/Users/yelyzaveta/Desktop/Repo_for_competition/CompetitionApp/CompetitionApp.csproj"
               }
             }
           }
